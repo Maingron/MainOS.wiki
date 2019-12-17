@@ -24,4 +24,19 @@ This is your programs JavaScript. Like the exec.css, it could also be named diff
 
 To view the program in MainOS, you have to "install" it.
 
+### installing your program
+Within MainOS, edit `C:/mainos/customprograms.txt` and enter the information for your program. Example:
+
+```JSON
+{
+"hansprogram": {
+  "id": "hansprogram",
+  "title": "The Program of Hans",
+  "src": "program%20files/hans/exec.html",
+  "icon": "program%20files/hans/icon.svg"
+  }
+}
+```
+After that, restart MainOS and your program should appear on your desktop.
+
 ...
