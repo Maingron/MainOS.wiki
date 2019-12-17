@@ -6,13 +6,22 @@ In your program folder, you need the following files:
 - exec.css
 - exec.js
 
-Exec.html:
+### exec.html:
 You need to build a normal HTML structure and import the following files like that:
 ```html
 <head>
-<link rel="stylesheet" href="../../helper.css>
-<script src="../../helper.js></script>
+<link rel="stylesheet" href="../../helper.css">
+<script src="../../helper.js"></script>
 </head>
 ```
+helper.css will help to provide an unique UI to the user, helper.js will do the same with UX, except you get access to useful functions and you should implement them.
+
+### exec.css
+This is the stylesheet for your program. You could name it differently, but it's suggested to name it exec.css.
+
+### exec.js
+This is your programs JavaScript. Like the exec.css, it could also be named differently.
+
+To view the program in MainOS, you have to "install" it.
 
 ...
