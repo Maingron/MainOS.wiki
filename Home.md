@@ -6,3 +6,6 @@ Welcome to the MainOS wiki!
   - [IOFS](IOfs)
     - [loadfile()](loadfile()) Load a file
     - [savefile()](savefile()) Save a file
+    - [savedir()](savedir()) Create a directory
+    - [deletefile()](deletefile()) Delete a file or directory
+    - [isfile()](isfile()) Check if file exists
