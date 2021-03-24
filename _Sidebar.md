@@ -4,3 +4,6 @@
   - [IOFS](IOfs)
     - [loadfile()](loadfile())
     - [savefile()](savefile())
+    - [savedir()](savedir())
+    - [deletefile()](deletefile())
+    - [isfile()](isfile())
