@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Creating your first program](Creating-your-first-program)
 - [API](API)
-  - [IOFS](IOfs)
+  - [IOfs](IOfs)
     - [loadfile()](loadfile())
     - [savefile()](savefile())
     - [savedir()](savedir())
