@@ -11,3 +11,4 @@ Welcome to the MainOS wiki!
     - [savedir()](savedir()) Create a directory
     - [deletefile()](deletefile()) Delete a file or directory
     - [isfile()](isfile()) Check if file exists
+    - [isfolder()](isfolder()) Check if destination is a folder
