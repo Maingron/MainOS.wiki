@@ -7,3 +7,4 @@
     - [savedir()](savedir())
     - [deletefile()](deletefile())
     - [isfile()](isfile())
+    - [isfolder()](isfolder())
