@@ -5,7 +5,7 @@ Welcome to the MainOS wiki!
 ### Developers look here:
 - [Creating your first program](Creating-your-first-program)
 - [API](API)
-  - [IOFS](IOfs)
+  - [IOfs](IOfs)
     - [loadfile()](loadfile()) Load a file
     - [savefile()](savefile()) Save a file
     - [savedir()](savedir()) Create a directory
