@@ -16,6 +16,19 @@ You need to build a normal HTML structure and import the following files like th
 ```
 helper.css will help to provide an unique UI to the user, helper.js will do the same with UX, except you get access to useful functions and you should implement them.
 
+#### Add meta stuff to your program
+You can add things like a title to your program. MainOS will read it from the exec.html file. Just make sure your \<head\>-Tag isn't malformed and fits entirely within the first 1200 chars.  
+Make sure to put all the meta after embedding helper.js, else it might cause errors and slowdowns  
+Stuff that will be read: 
+```html
+<!-- Necessary -->
+<title>The Title of your program</title>
+<link rel="shortcut icon" href="iofs:C:/Program Files/excel/icon.png"> <!-- Favicon / Program icon -->
+<meta version="1.2.3"> <!-- Current version of your program -->
+
+```
+
+
 ### exec.css
 This is the stylesheet for your program. You could name it differently, but it's suggested to name it exec.css.
 
@@ -31,9 +44,7 @@ Within MainOS, edit `C:/mainos/customprograms.txt` and enter the information for
 {
 "hansprogram": {
   "id": "hansprogram",
-  "title": "The Program of Hans",
-  "src": "program%20files/hans/exec.html",
-  "icon": "program%20files/hans/icon.svg"
+  "src": "program%20files/hans/exec.html"
   }
 }
 ```
