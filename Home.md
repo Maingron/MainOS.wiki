@@ -12,3 +12,5 @@ Welcome to the MainOS wiki!
     - [deletefile()](deletefile()) Delete a file or directory
     - [isfile()](isfile()) Check if file exists
     - [isfolder()](isfolder()) Check if destination is a folder
+  - [Maths](Maths)
+    - [random()](random())

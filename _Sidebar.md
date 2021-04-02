@@ -8,3 +8,5 @@
     - [deletefile()](deletefile())
     - [isfile()](isfile())
     - [isfolder()](isfolder())
+  - [Maths](Maths)
+    - [random()](random())
