@@ -2,15 +2,15 @@
 
 ## Code
 ```js
-isfile(path)
+isfile(path);
 ```
 
 ### Variables
-- path = Path of the desired file [String]
+- `path` = Path of the desired file [String]
 
 ### Example
 ```js
-isfile("C:/Documents and Settings/pi.txt")
+isfile("C:/Documents and Settings/pi.txt");
 ```
 
 ## Explanation

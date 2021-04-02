@@ -2,16 +2,16 @@
 
 ## Code
 ```js
-deletefile(path)
+deletefile(path);
 ```
 
 ### Variables
-- path = Path of the desired file to delete [String]
+- `path` = Path of the desired file to delete [String]
 
 ### Example
 ```js
-deletefile("C:/Documents and Settings/pi.txt")
-deletefile("C:/Documents and Settings/")
+deletefile("C:/Documents and Settings/pi.txt");
+deletefile("C:/Documents and Settings/");
 ```
 
 ## Explanation

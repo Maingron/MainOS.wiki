@@ -2,15 +2,15 @@
 
 ## Code
 ```js
-savedir(path)
+savedir(path);
 ```
 
 ### Variables
-- path = Path of the desired folder destination [String]
+- `path` = Path of the desired folder destination [String]
 
 ### Example
 ```js
-savedir("C:/hackerman/")
+savedir("C:/hackerman/");
 ```
 
 ## Explanation

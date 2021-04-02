@@ -2,15 +2,15 @@
 
 ## Code
 ```js
-isfolder(path)
+isfolder(path);
 ```
 
 ### Variables
-- path = Path of the desired folder [String]
+- `path` = Path of the desired folder [String]
 
 ### Example
 ```js
-isfolder("C:/Documents and Settings")
+isfolder("C:/Documents and Settings");
 ```
 
 ## Explanation
