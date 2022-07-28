@@ -1,4 +1,4 @@
-Welcome to the MainOS wiki!
+Welcome to the MainOS (Maingron OS) wiki!
 
 ## Table of contents
 
