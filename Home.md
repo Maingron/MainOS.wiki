@@ -6,6 +6,7 @@ Welcome to the MainOS (Maingron OS) wiki!
 - [Creating your first program](Creating-your-first-program)
 - [API](API)
   - [IOfs](IOfs)
+    - [File Metadata](File-Metadata)
     - [loadfile()](loadfile()) Load a file
     - [savefile()](savefile()) Save a file
     - [savedir()](savedir()) Create a directory
