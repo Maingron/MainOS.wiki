@@ -2,6 +2,7 @@
 - [Creating your first program](Creating-your-first-program)
 - [API](API)
   - [IOfs](IOfs)
+    - [File Metadata](File-Metadata)
     - [loadfile()](loadfile())
     - [savefile()](savefile())
     - [savedir()](savedir())
